@@ -53,3 +53,4 @@ Example request body:
 - A 10% discount applies when the subtotal is greater than 100.
 
 Read those rules carefully before writing your tests.
+Tests run automatically with GitHub.Actions
